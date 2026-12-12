@@ -1,0 +1,33 @@
+Positions: 2097  train: 1663  test: 434
+HELD-OUT TEST (rotations/mirrors never shared with training)
+Exact-label accuracy: 0.912
+Optimal-move rate (legal move, any equally best): 0.933
+              precision    recall  f1-score   support
+
+           0       0.80      0.92      0.85        60
+           1       0.93      0.97      0.95        29
+           2       0.84      0.92      0.88        52
+           3       1.00      0.89      0.94        28
+           4       0.94      0.89      0.92       112
+           5       1.00      1.00      1.00        28
+           6       0.94      0.87      0.90        52
+           7       0.96      0.96      0.96        27
+           8       0.93      0.89      0.91        46
+
+    accuracy                           0.91       434
+   macro avg       0.93      0.92      0.92       434
+weighted avg       0.92      0.91      0.91       434
+
+Confusion matrix (rows = true cell 0-8, columns = predicted):
+[[ 55   0   1   0   2   0   1   1   0]
+ [  1  28   0   0   0   0   0   0   0]
+ [  1   0  48   0   2   0   1   0   0]
+ [  2   0   1  25   0   0   0   0   0]
+ [  3   1   4   0 100   0   1   0   3]
+ [  0   0   0   0   0  28   0   0   0]
+ [  2   0   3   0   2   0  45   0   0]
+ [  0   1   0   0   0   0   0  26   0]
+ [  5   0   0   0   0   0   0   0  41]]
+
+SAVED MODEL (trained on all positions) vs every human move sequence
+Human wins: 0  AI wins: 368  Draws: 153
